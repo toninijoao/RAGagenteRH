@@ -58,7 +58,7 @@ def gerar_chunks(documentos):   # CHUNKING
 
     return splitter.split_documents(documentos)
 
-def enriquecer_chunks(chunks):   #ENRIQUECIMENTO COM METADADOS / INCREMENTO POR CATEGORIA
+def enriquecer_chunks(chunks):   #ENRIQUECIMENTO COM METADADOS / INCREMENTO POR CATEGORIA DAS CHUNKS
     """
     Classifica as chunks por categoria semântica
     """
