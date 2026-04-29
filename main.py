@@ -95,7 +95,7 @@ def criar_vectorstore(_chunks):    #CHAMAR VECTOR STORE
 
     return vectorstore 
 
-def rerank_documentos(pergunta, documentos, llm):    #RERANKING (novo e crucial)
+def rerank_documentos(pergunta, documentos, llm):    #RERANKING (novo e crucial para resgatar chunks relevantes perdidos)
     """
     Reordena os documentos recuperados com base na relevância, usando o próprio LLM(reranking semantico)
     """
