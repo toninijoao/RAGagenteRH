@@ -58,7 +58,7 @@ def gerar_chunks(documentos):   # CHUNKING
 
     return splitter.split_documents(documentos)
 
-def enriquecer_chunks(chunks):   #ENRIQUECIMENTO COM METADADOS / INCREMENTO POR CATEGORIA
+def enriquecer_chunks(chunks):   #ENRIQUECIMENTO COM METADADOS / INCREMENTO POR CATEGORIA DAS CHUNKS
     """
     Classifica as chunks por categoria semântica
     """
@@ -95,7 +95,7 @@ def criar_vectorstore(_chunks):    #CHAMAR VECTOR STORE
 
     return vectorstore 
 
-def rerank_documentos(pergunta, documentos, llm):    #RERANKING (novo e crucial)
+def rerank_documentos(pergunta, documentos, llm):    #RERANKING (novo e crucial para resgatar chunks relevantes perdidos)
     """
     Reordena os documentos recuperados com base na relevância, usando o próprio LLM(reranking semantico)
     """
