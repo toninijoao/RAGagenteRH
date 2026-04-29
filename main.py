@@ -135,7 +135,7 @@ def rerank_documentos(pergunta, documentos, llm):    #RERANKING (novo e crucial 
 
         documentos_com_rank.append((score, doc))
 
-    documentos_ordenados = sorted(   #(ordena do mais relevante ao menos relevante)
+    documentos_ordenados = sorted(   #(ordena os chunks do mais relevante ao menos relevante)
         documentos_com_rank,
         key = lambda x: x[0],  #(para dizer que será baseado no score)
         reverse = True          #(para dizer que a ordem é do maior para o menor)
